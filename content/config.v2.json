@@ -1,0 +1,60 @@
+{
+  "type": "config",
+  "id": "config-v2",
+  "version": "6",
+  "sections": {
+    "career": [
+      "career",
+      "hr"
+    ],
+    "technical": [
+      "qa",
+      "automation",
+      "api",
+      "devops",
+      "ai",
+      "leadership"
+    ],
+    "today": [
+      "english"
+    ]
+  },
+  "personal_defaults": {
+    "years": "over seven years",
+    "available_from": "February 2027",
+    "mission_end": "end of January 2027"
+  },
+  "interview_ready": {
+    "scale": 5,
+    "min_each": 4,
+    "min_mocks": 2,
+    "min_followups": 2,
+    "min_answered": 1,
+    "kinds": [
+      "technical",
+      "mixed"
+    ]
+  },
+  "_note": "mock_schedule, rubric_labels and the readiness rule are taken from R5 PROGRAMME.md (day 7 A, 14 B, 21 D, 27 C, 29 E; 1-5 rubric; two distinct mocks on different days, one technical or mixed, all applicable dimensions >=4, no unresolved factual error, >=2 follow-ups answered per mock). mock_kinds is the app's reading of the mock titles (A recruiter-only; B, C, D technical; E mixed) and should be confirmed by ChatGPT. min_answered (a 'full' mock = at least 80% of its questions answered) is the app's definition. personal_defaults are used only while a personal field is untouched.",
+  "mock_schedule": {
+    "7": "A",
+    "14": "B",
+    "21": "D",
+    "27": "C",
+    "29": "E"
+  },
+  "mock_kinds": {
+    "A": "recruiter",
+    "B": "technical",
+    "C": "technical",
+    "D": "technical",
+    "E": "mixed"
+  },
+  "rubric_labels": {
+    "1": "unable to answer",
+    "2": "major gaps",
+    "3": "understandable with gaps",
+    "4": "clear and mostly accurate",
+    "5": "clear, precise and adaptable"
+  }
+}

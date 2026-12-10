@@ -1,0 +1,1625 @@
+{
+  "version": "2.0-general-r4",
+  "lessons": [
+    {
+      "id": "GEN01",
+      "legacy_day": 1,
+      "title": "Freedom and choices",
+      "question": "What does freedom mean to you?",
+      "answer": "To me, freedom means having meaningful choices. Money can help, but time and the ability to decide how to use it matter just as much. I would rather have a sustainable routine than a life with no commitments at all.",
+      "basis": "illustrative",
+      "key_points": [
+        "choices",
+        "time",
+        "sustainable routine"
+      ],
+      "vocabulary": [
+        {
+          "english": "meaningful choices",
+          "french": "choix qui ont du sens"
+        },
+        {
+          "english": "sustainable routine",
+          "french": "routine durable"
+        },
+        {
+          "english": "just as much",
+          "french": "tout autant"
+        }
+      ],
+      "shadowing": "To me, freedom means having meaningful choices. Money can help, but time and the ability to decide how to use it matter just as much. I would rather have a sustainable routine than a life with no commitments at all.",
+      "followups": [
+        {
+          "question": "Can commitments increase freedom?",
+          "answer": "Yes. A useful commitment can create stability and give us more options later."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "choix qui ont du sens",
+          "answer": "meaningful choices"
+        },
+        {
+          "prompt": "routine durable",
+          "answer": "sustainable routine"
+        },
+        {
+          "prompt": "tout autant",
+          "answer": "just as much"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: choices, time, sustainable routine.",
+        "Answer this without notes: Can commitments increase freedom?",
+        "Use meaningful choices in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "To me, freedom means having meaningful choices."
+    },
+    {
+      "id": "GEN02",
+      "legacy_day": 2,
+      "title": "Changing your mind",
+      "question": "When is it useful to change your mind?",
+      "answer": "Changing your mind makes sense when new evidence challenges your original assumptions. It does not mean you were careless. It means you are willing to reconsider your position instead of defending it at all costs.",
+      "basis": "illustrative",
+      "key_points": [
+        "new evidence",
+        "assumptions",
+        "reconsider"
+      ],
+      "vocabulary": [
+        {
+          "english": "reconsider",
+          "french": "reconsidérer"
+        },
+        {
+          "english": "overlook",
+          "french": "ne pas remarquer"
+        },
+        {
+          "english": "at all costs",
+          "french": "à tout prix"
+        }
+      ],
+      "shadowing": "Changing your mind makes sense when new evidence challenges your original assumptions. It does not mean you were careless. It means you are willing to reconsider your position instead of defending it at all costs.",
+      "followups": [
+        {
+          "question": "How do you admit you were wrong?",
+          "answer": "I would say that I had overlooked something and explain what changed my view."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "reconsidérer",
+          "answer": "reconsider"
+        },
+        {
+          "prompt": "ne pas remarquer",
+          "answer": "overlook"
+        },
+        {
+          "prompt": "à tout prix",
+          "answer": "at all costs"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: new evidence, assumptions, reconsider.",
+        "Answer this without notes: How do you admit you were wrong?",
+        "Use reconsider in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "Changing your mind makes sense when new evidence challenges your original assumptions."
+    },
+    {
+      "id": "GEN03",
+      "legacy_day": 3,
+      "title": "Habits",
+      "question": "What makes a habit sustainable?",
+      "answer": "A sustainable habit fits into ordinary life. I would start with a small action and attach it to something I already do. If I miss a day, I can resume rather than abandon the whole routine.",
+      "basis": "illustrative",
+      "key_points": [
+        "small action",
+        "existing routine",
+        "resume"
+      ],
+      "vocabulary": [
+        {
+          "english": "attach to",
+          "french": "associer à"
+        },
+        {
+          "english": "resume",
+          "french": "reprendre"
+        },
+        {
+          "english": "consistency",
+          "french": "régularité"
+        }
+      ],
+      "shadowing": "A sustainable habit fits into ordinary life. I would start with a small action and attach it to something I already do. If I miss a day, I can resume rather than abandon the whole routine.",
+      "followups": [
+        {
+          "question": "What if motivation disappears?",
+          "answer": "I would reduce the effort required and focus on consistency."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "associer à",
+          "answer": "attach to"
+        },
+        {
+          "prompt": "reprendre",
+          "answer": "resume"
+        },
+        {
+          "prompt": "régularité",
+          "answer": "consistency"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: small action, existing routine, resume.",
+        "Answer this without notes: What if motivation disappears?",
+        "Use attach to in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "A sustainable habit fits into ordinary life."
+    },
+    {
+      "id": "GEN04",
+      "legacy_day": 4,
+      "title": "Describing a place",
+      "question": "Describe what makes a place memorable.",
+      "answer": "A place can be memorable because of its atmosphere rather than its landmarks. Imagine a quiet street with small cafés and people chatting outside. The details create a sense of belonging that a photograph cannot fully capture.",
+      "basis": "illustrative",
+      "key_points": [
+        "atmosphere",
+        "details",
+        "belonging"
+      ],
+      "vocabulary": [
+        {
+          "english": "landmark",
+          "french": "lieu emblématique"
+        },
+        {
+          "english": "belonging",
+          "french": "appartenance"
+        },
+        {
+          "english": "unwind",
+          "french": "se détendre"
+        }
+      ],
+      "shadowing": "A place can be memorable because of its atmosphere rather than its landmarks. Imagine a quiet street with small cafés and people chatting outside. The details create a sense of belonging that a photograph cannot fully capture.",
+      "followups": [
+        {
+          "question": "Would you prefer a busy city?",
+          "answer": "It depends on whether I want stimulation or somewhere to unwind."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "lieu emblématique",
+          "answer": "landmark"
+        },
+        {
+          "prompt": "appartenance",
+          "answer": "belonging"
+        },
+        {
+          "prompt": "se détendre",
+          "answer": "unwind"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: atmosphere, details, belonging.",
+        "Answer this without notes: Would you prefer a busy city?",
+        "Use landmark in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "A place can be memorable because of its atmosphere rather than its landmarks."
+    },
+    {
+      "id": "GEN05",
+      "legacy_day": 5,
+      "title": "Explain your job",
+      "question": "Explain software testing to a child.",
+      "answer": "Imagine someone builds a game. My job is to try it in different ways and check whether it behaves as expected. If something goes wrong, I explain what happened so the team can fix it.",
+      "basis": "illustrative",
+      "key_points": [
+        "game",
+        "expected behavior",
+        "report problem"
+      ],
+      "vocabulary": [
+        {
+          "english": "behave as expected",
+          "french": "fonctionner comme prévu"
+        },
+        {
+          "english": "go wrong",
+          "french": "mal tourner"
+        },
+        {
+          "english": "investigate",
+          "french": "enquêter"
+        }
+      ],
+      "shadowing": "Imagine someone builds a game. My job is to try it in different ways and check whether it behaves as expected. If something goes wrong, I explain what happened so the team can fix it.",
+      "followups": [
+        {
+          "question": "Do you fix the game yourself?",
+          "answer": "Sometimes I help investigate, but developers usually make the changes."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "fonctionner comme prévu",
+          "answer": "behave as expected"
+        },
+        {
+          "prompt": "mal tourner",
+          "answer": "go wrong"
+        },
+        {
+          "prompt": "enquêter",
+          "answer": "investigate"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: game, expected behavior, report problem.",
+        "Answer this without notes: Do you fix the game yourself?",
+        "Use behave as expected in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "Imagine someone builds a game."
+    },
+    {
+      "id": "GEN06",
+      "legacy_day": 6,
+      "title": "Spontaneous decisions",
+      "question": "When is spontaneity useful?",
+      "answer": "Spontaneity can make life more interesting, especially when the consequences are small. For bigger decisions, I would check the cost and risks first. Being spontaneous does not have to mean ignoring practical constraints.",
+      "basis": "illustrative",
+      "key_points": [
+        "small stakes",
+        "risks",
+        "constraints"
+      ],
+      "vocabulary": [
+        {
+          "english": "stakes",
+          "french": "enjeux"
+        },
+        {
+          "english": "constraints",
+          "french": "contraintes"
+        },
+        {
+          "english": "on the way",
+          "french": "en chemin"
+        }
+      ],
+      "shadowing": "Spontaneity can make life more interesting, especially when the consequences are small. For bigger decisions, I would check the cost and risks first. Being spontaneous does not have to mean ignoring practical constraints.",
+      "followups": [
+        {
+          "question": "Give an example.",
+          "answer": "Choosing a new café on the way home is a low-risk spontaneous decision."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "enjeux",
+          "answer": "stakes"
+        },
+        {
+          "prompt": "contraintes",
+          "answer": "constraints"
+        },
+        {
+          "prompt": "en chemin",
+          "answer": "on the way"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: small stakes, risks, constraints.",
+        "Answer this without notes: Give an example.",
+        "Use stakes in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "Spontaneity can make life more interesting, especially when the consequences are small."
+    },
+    {
+      "id": "GEN07",
+      "legacy_day": 7,
+      "title": "Confidence",
+      "question": "What does confident speaking sound like?",
+      "answer": "A confident speaker does not need perfect grammar. They express a clear idea, pause when necessary and recover when they cannot find a word. The aim is to communicate, not to impress everyone.",
+      "basis": "illustrative",
+      "key_points": [
+        "clear idea",
+        "pause",
+        "recover"
+      ],
+      "vocabulary": [
+        {
+          "english": "recover",
+          "french": "se reprendre"
+        },
+        {
+          "english": "aim",
+          "french": "objectif"
+        },
+        {
+          "english": "impress",
+          "french": "impressionner"
+        }
+      ],
+      "shadowing": "A confident speaker does not need perfect grammar. They express a clear idea, pause when necessary and recover when they cannot find a word. The aim is to communicate, not to impress everyone.",
+      "followups": [
+        {
+          "question": "What if you forget a word?",
+          "answer": "I would describe what I mean using simpler words."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "se reprendre",
+          "answer": "recover"
+        },
+        {
+          "prompt": "objectif",
+          "answer": "aim"
+        },
+        {
+          "prompt": "impressionner",
+          "answer": "impress"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: clear idea, pause, recover.",
+        "Answer this without notes: What if you forget a word?",
+        "Use recover in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "A confident speaker does not need perfect grammar."
+    },
+    {
+      "id": "GEN08",
+      "legacy_day": 8,
+      "title": "Learning a skill",
+      "question": "How would you teach a beginner a new skill?",
+      "answer": "I would demonstrate one small task, let the learner try it and give specific feedback. Once they understand the basics, I would gradually increase the difficulty. Too much information at once can be overwhelming.",
+      "basis": "illustrative",
+      "key_points": [
+        "demonstrate",
+        "practice",
+        "feedback"
+      ],
+      "vocabulary": [
+        {
+          "english": "gradually",
+          "french": "progressivement"
+        },
+        {
+          "english": "overwhelming",
+          "french": "accablant"
+        },
+        {
+          "english": "independently",
+          "french": "de façon autonome"
+        }
+      ],
+      "shadowing": "I would demonstrate one small task, let the learner try it and give specific feedback. Once they understand the basics, I would gradually increase the difficulty. Too much information at once can be overwhelming.",
+      "followups": [
+        {
+          "question": "How do you check understanding?",
+          "answer": "I ask the learner to explain or demonstrate the task independently."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "progressivement",
+          "answer": "gradually"
+        },
+        {
+          "prompt": "accablant",
+          "answer": "overwhelming"
+        },
+        {
+          "prompt": "de façon autonome",
+          "answer": "independently"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: demonstrate, practice, feedback.",
+        "Answer this without notes: How do you check understanding?",
+        "Use gradually in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "I would demonstrate one small task, let the learner try it and give specific feedback."
+    },
+    {
+      "id": "GEN09",
+      "legacy_day": 9,
+      "title": "Misunderstandings",
+      "question": "How do you handle a misunderstanding?",
+      "answer": "I would first check what the other person meant instead of assuming they were wrong. Then I would explain how I understood their message. A short clarification can prevent a much bigger problem.",
+      "basis": "illustrative",
+      "key_points": [
+        "check meaning",
+        "explain interpretation",
+        "clarify"
+      ],
+      "vocabulary": [
+        {
+          "english": "assume",
+          "french": "supposer"
+        },
+        {
+          "english": "clarification",
+          "french": "clarification"
+        },
+        {
+          "english": "deadline",
+          "french": "date limite"
+        }
+      ],
+      "shadowing": "I would first check what the other person meant instead of assuming they were wrong. Then I would explain how I understood their message. A short clarification can prevent a much bigger problem.",
+      "followups": [
+        {
+          "question": "What phrase would you use?",
+          "answer": "Just to make sure I understood correctly, did you mean that the deadline has changed?"
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "supposer",
+          "answer": "assume"
+        },
+        {
+          "prompt": "clarification",
+          "answer": "clarification"
+        },
+        {
+          "prompt": "date limite",
+          "answer": "deadline"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: check meaning, explain interpretation, clarify.",
+        "Answer this without notes: What phrase would you use?",
+        "Use assume in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "I would first check what the other person meant instead of assuming they were wrong."
+    },
+    {
+      "id": "GEN10",
+      "legacy_day": 10,
+      "title": "Tone",
+      "question": "Why does tone matter in conversation?",
+      "answer": "The same sentence can sound friendly or impatient depending on the tone. I try not to draw conclusions from tone alone, especially in a second language. Asking a neutral question is often more useful than guessing.",
+      "basis": "illustrative",
+      "key_points": [
+        "tone",
+        "context",
+        "neutral question"
+      ],
+      "vocabulary": [
+        {
+          "english": "draw conclusions",
+          "french": "tirer des conclusions"
+        },
+        {
+          "english": "impatient",
+          "french": "impatient"
+        },
+        {
+          "english": "concern",
+          "french": "préoccupation"
+        }
+      ],
+      "shadowing": "The same sentence can sound friendly or impatient depending on the tone. I try not to draw conclusions from tone alone, especially in a second language. Asking a neutral question is often more useful than guessing.",
+      "followups": [
+        {
+          "question": "How would you check?",
+          "answer": "I might ask whether this is a concern or simply a suggestion."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "tirer des conclusions",
+          "answer": "draw conclusions"
+        },
+        {
+          "prompt": "impatient",
+          "answer": "impatient"
+        },
+        {
+          "prompt": "préoccupation",
+          "answer": "concern"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: tone, context, neutral question.",
+        "Answer this without notes: How would you check?",
+        "Use draw conclusions in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "The same sentence can sound friendly or impatient depending on the tone."
+    },
+    {
+      "id": "GEN11",
+      "legacy_day": 11,
+      "title": "Rest and learning",
+      "question": "Why should learning include breaks?",
+      "answer": "Breaks help us manage attention and avoid trying to absorb too much at once. I would rather practise regularly and return with fresh energy than force myself through a long session when I cannot concentrate.",
+      "basis": "illustrative",
+      "key_points": [
+        "attention",
+        "regular practice",
+        "fresh energy"
+      ],
+      "vocabulary": [
+        {
+          "english": "absorb",
+          "french": "assimiler"
+        },
+        {
+          "english": "checkpoint",
+          "french": "point de contrôle"
+        },
+        {
+          "english": "concentrate",
+          "french": "se concentrer"
+        }
+      ],
+      "shadowing": "Breaks help us manage attention and avoid trying to absorb too much at once. I would rather practise regularly and return with fresh energy than force myself through a long session when I cannot concentrate.",
+      "followups": [
+        {
+          "question": "How would you plan a break?",
+          "answer": "I would stop at a natural checkpoint and decide what to resume next."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "assimiler",
+          "answer": "absorb"
+        },
+        {
+          "prompt": "point de contrôle",
+          "answer": "checkpoint"
+        },
+        {
+          "prompt": "se concentrer",
+          "answer": "concentrate"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: attention, regular practice, fresh energy.",
+        "Answer this without notes: How would you plan a break?",
+        "Use absorb in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "Breaks help us manage attention and avoid trying to absorb too much at once."
+    },
+    {
+      "id": "GEN12",
+      "legacy_day": 12,
+      "title": "Travel disruption",
+      "question": "What would you do if you missed a connection?",
+      "answer": "I would check the next available connection and ask the airline what options are available. Then I would compare the cost and arrival time before making a decision. Staying calm helps me focus on what I can actually change.",
+      "basis": "illustrative",
+      "key_points": [
+        "options",
+        "cost",
+        "arrival time"
+      ],
+      "vocabulary": [
+        {
+          "english": "connection",
+          "french": "correspondance"
+        },
+        {
+          "english": "rebook",
+          "french": "réserver à nouveau"
+        },
+        {
+          "english": "available",
+          "french": "disponible"
+        }
+      ],
+      "shadowing": "I would check the next available connection and ask the airline what options are available. Then I would compare the cost and arrival time before making a decision. Staying calm helps me focus on what I can actually change.",
+      "followups": [
+        {
+          "question": "What would you ask at the desk?",
+          "answer": "Could you tell me whether I can be rebooked on the next flight?"
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "correspondance",
+          "answer": "connection"
+        },
+        {
+          "prompt": "réserver à nouveau",
+          "answer": "rebook"
+        },
+        {
+          "prompt": "disponible",
+          "answer": "available"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: options, cost, arrival time.",
+        "Answer this without notes: What would you ask at the desk?",
+        "Use connection in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "I would check the next available connection and ask the airline what options are available."
+    },
+    {
+      "id": "GEN13",
+      "legacy_day": 13,
+      "title": "Trying something new",
+      "question": "What helps you try an unfamiliar activity?",
+      "answer": "I find it useful to lower the stakes. Instead of expecting to be good immediately, I would treat the first attempt as an experiment. That gives me a chance to learn without turning every mistake into a judgment.",
+      "basis": "illustrative",
+      "key_points": [
+        "low stakes",
+        "experiment",
+        "learn"
+      ],
+      "vocabulary": [
+        {
+          "english": "unfamiliar",
+          "french": "peu familier"
+        },
+        {
+          "english": "attempt",
+          "french": "tentative"
+        },
+        {
+          "english": "judgment",
+          "french": "jugement"
+        }
+      ],
+      "shadowing": "I find it useful to lower the stakes. Instead of expecting to be good immediately, I would treat the first attempt as an experiment. That gives me a chance to learn without turning every mistake into a judgment.",
+      "followups": [
+        {
+          "question": "What if the first attempt goes badly?",
+          "answer": "I would identify one thing to improve and try again if the activity still interests me."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "peu familier",
+          "answer": "unfamiliar"
+        },
+        {
+          "prompt": "tentative",
+          "answer": "attempt"
+        },
+        {
+          "prompt": "jugement",
+          "answer": "judgment"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: low stakes, experiment, learn.",
+        "Answer this without notes: What if the first attempt goes badly?",
+        "Use unfamiliar in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "I find it useful to lower the stakes."
+    },
+    {
+      "id": "GEN14",
+      "legacy_day": 14,
+      "title": "Checkpoint",
+      "question": "How can you measure speaking progress?",
+      "answer": "I would compare two recordings on the same topic. I would listen for clearer ideas, fewer long pauses and better recovery when I hesitate. I would also check whether I can answer a follow-up without preparing it.",
+      "basis": "illustrative",
+      "key_points": [
+        "compare recordings",
+        "clarity",
+        "follow-up"
+      ],
+      "vocabulary": [
+        {
+          "english": "steady pace",
+          "french": "rythme régulier"
+        },
+        {
+          "english": "hesitate",
+          "french": "hésiter"
+        },
+        {
+          "english": "clarity",
+          "french": "clarté"
+        }
+      ],
+      "shadowing": "I would compare two recordings on the same topic. I would listen for clearer ideas, fewer long pauses and better recovery when I hesitate. I would also check whether I can answer a follow-up without preparing it.",
+      "followups": [
+        {
+          "question": "Is speaking faster always better?",
+          "answer": "No. A steady pace and clear meaning matter more than speed."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "rythme régulier",
+          "answer": "steady pace"
+        },
+        {
+          "prompt": "hésiter",
+          "answer": "hesitate"
+        },
+        {
+          "prompt": "clarté",
+          "answer": "clarity"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: compare recordings, clarity, follow-up.",
+        "Answer this without notes: Is speaking faster always better?",
+        "Use steady pace in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "I would compare two recordings on the same topic."
+    },
+    {
+      "id": "GEN15",
+      "legacy_day": 15,
+      "title": "Regret",
+      "question": "How can a difficult decision become useful?",
+      "answer": "A difficult decision can teach us something even if the outcome was disappointing. I would separate what I knew at the time from what I know now. Then I would use that lesson to make a better decision next time.",
+      "basis": "illustrative",
+      "key_points": [
+        "outcome",
+        "past information",
+        "lesson"
+      ],
+      "vocabulary": [
+        {
+          "english": "outcome",
+          "french": "résultat"
+        },
+        {
+          "english": "hindsight",
+          "french": "recul rétrospectif"
+        },
+        {
+          "english": "disappointing",
+          "french": "décevant"
+        }
+      ],
+      "shadowing": "A difficult decision can teach us something even if the outcome was disappointing. I would separate what I knew at the time from what I know now. Then I would use that lesson to make a better decision next time.",
+      "followups": [
+        {
+          "question": "Can hindsight be misleading?",
+          "answer": "Yes. We may judge an earlier decision using information we did not have then."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "résultat",
+          "answer": "outcome"
+        },
+        {
+          "prompt": "recul rétrospectif",
+          "answer": "hindsight"
+        },
+        {
+          "prompt": "décevant",
+          "answer": "disappointing"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: outcome, past information, lesson.",
+        "Answer this without notes: Can hindsight be misleading?",
+        "Use outcome in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "A difficult decision can teach us something even if the outcome was disappointing."
+    },
+    {
+      "id": "GEN16",
+      "legacy_day": 16,
+      "title": "Debate",
+      "question": "Is complete freedom desirable?",
+      "answer": "I see both sides. Freedom allows people to explore opportunities, but some structure makes it easier to follow through. I think the useful balance is choosing commitments that support the life we want.",
+      "basis": "illustrative",
+      "key_points": [
+        "both sides",
+        "structure",
+        "balance"
+      ],
+      "vocabulary": [
+        {
+          "english": "desirable",
+          "french": "souhaitable"
+        },
+        {
+          "english": "follow through",
+          "french": "aller au bout"
+        },
+        {
+          "english": "downside",
+          "french": "inconvénient"
+        }
+      ],
+      "shadowing": "I see both sides. Freedom allows people to explore opportunities, but some structure makes it easier to follow through. I think the useful balance is choosing commitments that support the life we want.",
+      "followups": [
+        {
+          "question": "What is the downside of structure?",
+          "answer": "Too much structure can make it difficult to adapt when priorities change."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "souhaitable",
+          "answer": "desirable"
+        },
+        {
+          "prompt": "aller au bout",
+          "answer": "follow through"
+        },
+        {
+          "prompt": "inconvénient",
+          "answer": "downside"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: both sides, structure, balance.",
+        "Answer this without notes: What is the downside of structure?",
+        "Use desirable in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "I see both sides."
+    },
+    {
+      "id": "GEN17",
+      "legacy_day": 17,
+      "title": "Memory",
+      "question": "How would you remember a new expression?",
+      "answer": "I would use it in a sentence that has meaning for me, then recall it without looking at the translation. A few days later, I would try using it in a different context. Recognition alone is not enough.",
+      "basis": "illustrative",
+      "key_points": [
+        "personal sentence",
+        "recall",
+        "new context"
+      ],
+      "vocabulary": [
+        {
+          "english": "recall",
+          "french": "rappel actif"
+        },
+        {
+          "english": "retrieve",
+          "french": "récupérer"
+        },
+        {
+          "english": "recognition",
+          "french": "reconnaissance"
+        }
+      ],
+      "shadowing": "I would use it in a sentence that has meaning for me, then recall it without looking at the translation. A few days later, I would try using it in a different context. Recognition alone is not enough.",
+      "followups": [
+        {
+          "question": "What if you keep forgetting it?",
+          "answer": "I would simplify the example and practise retrieving it again."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "rappel actif",
+          "answer": "recall"
+        },
+        {
+          "prompt": "récupérer",
+          "answer": "retrieve"
+        },
+        {
+          "prompt": "reconnaissance",
+          "answer": "recognition"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: personal sentence, recall, new context.",
+        "Answer this without notes: What if you keep forgetting it?",
+        "Use recall in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "I would use it in a sentence that has meaning for me, then recall it without looking at the translation."
+    },
+    {
+      "id": "GEN18",
+      "legacy_day": 18,
+      "title": "Technical explanation",
+      "question": "Explain an automated test simply.",
+      "answer": "An automated test is a set of instructions that checks whether software behaves in a particular way. It can repeat the same check without someone doing every step manually. However, someone still needs to decide what is worth checking.",
+      "basis": "illustrative",
+      "key_points": [
+        "instructions",
+        "repeat",
+        "human judgment"
+      ],
+      "vocabulary": [
+        {
+          "english": "set of instructions",
+          "french": "ensemble d’instructions"
+        },
+        {
+          "english": "worth checking",
+          "french": "qui mérite d’être vérifié"
+        },
+        {
+          "english": "judgment",
+          "french": "discernement"
+        }
+      ],
+      "shadowing": "An automated test is a set of instructions that checks whether software behaves in a particular way. It can repeat the same check without someone doing every step manually. However, someone still needs to decide what is worth checking.",
+      "followups": [
+        {
+          "question": "Can automation replace all testing?",
+          "answer": "No. Exploratory testing and judgment remain important."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "ensemble d’instructions",
+          "answer": "set of instructions"
+        },
+        {
+          "prompt": "qui mérite d’être vérifié",
+          "answer": "worth checking"
+        },
+        {
+          "prompt": "discernement",
+          "answer": "judgment"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: instructions, repeat, human judgment.",
+        "Answer this without notes: Can automation replace all testing?",
+        "Use set of instructions in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "An automated test is a set of instructions that checks whether software behaves in a particular way."
+    },
+    {
+      "id": "GEN19",
+      "legacy_day": 19,
+      "title": "Remote work",
+      "question": "What are the advantages and limitations of remote work?",
+      "answer": "Remote work can reduce commuting and give people more flexibility. However, communication needs to be deliberate, especially when teams depend on each other. Clear expectations and regular contact can make remote collaboration effective.",
+      "basis": "illustrative",
+      "key_points": [
+        "flexibility",
+        "communication",
+        "expectations"
+      ],
+      "vocabulary": [
+        {
+          "english": "commuting",
+          "french": "trajets domicile-travail"
+        },
+        {
+          "english": "deliberate",
+          "french": "intentionnel"
+        },
+        {
+          "english": "expectations",
+          "french": "attentes"
+        }
+      ],
+      "shadowing": "Remote work can reduce commuting and give people more flexibility. However, communication needs to be deliberate, especially when teams depend on each other. Clear expectations and regular contact can make remote collaboration effective.",
+      "followups": [
+        {
+          "question": "When is an office useful?",
+          "answer": "An office can help with workshops or complex discussions that benefit from direct interaction."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "trajets domicile-travail",
+          "answer": "commuting"
+        },
+        {
+          "prompt": "intentionnel",
+          "answer": "deliberate"
+        },
+        {
+          "prompt": "attentes",
+          "answer": "expectations"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: flexibility, communication, expectations.",
+        "Answer this without notes: When is an office useful?",
+        "Use commuting in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "Remote work can reduce commuting and give people more flexibility."
+    },
+    {
+      "id": "GEN20",
+      "legacy_day": 20,
+      "title": "Managing uncertainty",
+      "question": "How do you deal with uncertainty?",
+      "answer": "I would separate what I can influence from what I cannot control. Then I would choose one practical action rather than trying to predict every possible outcome. I can adjust the plan as new information becomes available.",
+      "basis": "illustrative",
+      "key_points": [
+        "influence",
+        "practical action",
+        "adjust"
+      ],
+      "vocabulary": [
+        {
+          "english": "influence",
+          "french": "influencer"
+        },
+        {
+          "english": "adjust",
+          "french": "ajuster"
+        },
+        {
+          "english": "available",
+          "french": "disponible"
+        }
+      ],
+      "shadowing": "I would separate what I can influence from what I cannot control. Then I would choose one practical action rather than trying to predict every possible outcome. I can adjust the plan as new information becomes available.",
+      "followups": [
+        {
+          "question": "What if there is no immediate action?",
+          "answer": "I would set a time to review the situation and focus on another useful task."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "influencer",
+          "answer": "influence"
+        },
+        {
+          "prompt": "ajuster",
+          "answer": "adjust"
+        },
+        {
+          "prompt": "disponible",
+          "answer": "available"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: influence, practical action, adjust.",
+        "Answer this without notes: What if there is no immediate action?",
+        "Use influence in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "I would separate what I can influence from what I cannot control."
+    },
+    {
+      "id": "GEN21",
+      "legacy_day": 21,
+      "title": "Travel and perspective",
+      "question": "Can travel change how people think?",
+      "answer": "Travel can expose people to different ways of living and challenge familiar assumptions. But simply visiting another country does not guarantee personal growth. Curiosity and meaningful conversations often make the biggest difference.",
+      "basis": "illustrative",
+      "key_points": [
+        "exposure",
+        "assumptions",
+        "curiosity"
+      ],
+      "vocabulary": [
+        {
+          "english": "expose to",
+          "french": "exposer à"
+        },
+        {
+          "english": "broaden",
+          "french": "élargir"
+        },
+        {
+          "english": "background",
+          "french": "parcours"
+        }
+      ],
+      "shadowing": "Travel can expose people to different ways of living and challenge familiar assumptions. But simply visiting another country does not guarantee personal growth. Curiosity and meaningful conversations often make the biggest difference.",
+      "followups": [
+        {
+          "question": "Can you learn without travelling?",
+          "answer": "Of course. Reading and talking to people with different backgrounds can also broaden your perspective."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "exposer à",
+          "answer": "expose to"
+        },
+        {
+          "prompt": "élargir",
+          "answer": "broaden"
+        },
+        {
+          "prompt": "parcours",
+          "answer": "background"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: exposure, assumptions, curiosity.",
+        "Answer this without notes: Can you learn without travelling?",
+        "Use expose to in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "Travel can expose people to different ways of living and challenge familiar assumptions."
+    },
+    {
+      "id": "GEN22",
+      "legacy_day": 22,
+      "title": "Status update",
+      "question": "Give a short update on a fictional project.",
+      "answer": "The main checks are complete, but one integration issue is still open. The team is investigating the cause, and I will retest once a fix is available. At this stage, the release decision depends on the impact of that issue.",
+      "basis": "illustrative",
+      "key_points": [
+        "completed",
+        "blocker",
+        "next step"
+      ],
+      "vocabulary": [
+        {
+          "english": "still open",
+          "french": "toujours ouvert"
+        },
+        {
+          "english": "at this stage",
+          "french": "à ce stade"
+        },
+        {
+          "english": "updated build",
+          "french": "version actualisée"
+        }
+      ],
+      "shadowing": "The main checks are complete, but one integration issue is still open. The team is investigating the cause, and I will retest once a fix is available. At this stage, the release decision depends on the impact of that issue.",
+      "followups": [
+        {
+          "question": "What help do you need?",
+          "answer": "I need confirmation of the expected behavior and an updated build for retesting."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "toujours ouvert",
+          "answer": "still open"
+        },
+        {
+          "prompt": "à ce stade",
+          "answer": "at this stage"
+        },
+        {
+          "prompt": "version actualisée",
+          "answer": "updated build"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: completed, blocker, next step.",
+        "Answer this without notes: What help do you need?",
+        "Use still open in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "The main checks are complete, but one integration issue is still open."
+    },
+    {
+      "id": "GEN23",
+      "legacy_day": 23,
+      "title": "Disagreement",
+      "question": "How would you disagree with skipping a review?",
+      "answer": "I understand the time pressure, but skipping the review could leave an important risk unexamined. Could we focus the review on the highest-risk changes instead? That would help us make a more informed decision without delaying everything.",
+      "basis": "illustrative",
+      "key_points": [
+        "acknowledge",
+        "risk",
+        "alternative"
+      ],
+      "vocabulary": [
+        {
+          "english": "time pressure",
+          "french": "pression temporelle"
+        },
+        {
+          "english": "informed decision",
+          "french": "décision éclairée"
+        },
+        {
+          "english": "remaining risk",
+          "french": "risque résiduel"
+        }
+      ],
+      "shadowing": "I understand the time pressure, but skipping the review could leave an important risk unexamined. Could we focus the review on the highest-risk changes instead? That would help us make a more informed decision without delaying everything.",
+      "followups": [
+        {
+          "question": "What if the team insists?",
+          "answer": "I would document the remaining risk and make sure the decision owner understands it."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "pression temporelle",
+          "answer": "time pressure"
+        },
+        {
+          "prompt": "décision éclairée",
+          "answer": "informed decision"
+        },
+        {
+          "prompt": "risque résiduel",
+          "answer": "remaining risk"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: acknowledge, risk, alternative.",
+        "Answer this without notes: What if the team insists?",
+        "Use time pressure in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "I understand the time pressure, but skipping the review could leave an important risk unexamined."
+    },
+    {
+      "id": "GEN24",
+      "legacy_day": 24,
+      "title": "Professional introduction",
+      "question": "How can you introduce yourself briefly?",
+      "answer": "A useful introduction explains what you do, the experience most relevant to the listener and what you are looking for. For an interview, I would focus on the role rather than listing every tool I know.",
+      "basis": "illustrative",
+      "key_points": [
+        "role",
+        "relevant experience",
+        "goal"
+      ],
+      "vocabulary": [
+        {
+          "english": "relevant",
+          "french": "pertinent"
+        },
+        {
+          "english": "listener",
+          "french": "interlocuteur"
+        },
+        {
+          "english": "focus on",
+          "french": "se concentrer sur"
+        }
+      ],
+      "shadowing": "A useful introduction explains what you do, the experience most relevant to the listener and what you are looking for. For an interview, I would focus on the role rather than listing every tool I know.",
+      "followups": [
+        {
+          "question": "How do you make it shorter?",
+          "answer": "I would keep one main strength and one relevant example."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "pertinent",
+          "answer": "relevant"
+        },
+        {
+          "prompt": "interlocuteur",
+          "answer": "listener"
+        },
+        {
+          "prompt": "se concentrer sur",
+          "answer": "focus on"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: role, relevant experience, goal.",
+        "Answer this without notes: How do you make it shorter?",
+        "Use relevant in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "A useful introduction explains what you do, the experience most relevant to the listener and what you are looking for."
+    },
+    {
+      "id": "GEN25",
+      "legacy_day": 25,
+      "title": "Learning from mistakes",
+      "question": "How should someone respond to a work mistake?",
+      "answer": "I would acknowledge the mistake, assess its impact and take steps to correct it. Afterward, I would look for a practical way to prevent the same issue. The goal is to learn, not to hide what happened.",
+      "basis": "illustrative",
+      "key_points": [
+        "acknowledge",
+        "impact",
+        "prevention"
+      ],
+      "vocabulary": [
+        {
+          "english": "acknowledge",
+          "french": "reconnaître"
+        },
+        {
+          "english": "assess",
+          "french": "évaluer"
+        },
+        {
+          "english": "prevent",
+          "french": "prévenir"
+        }
+      ],
+      "shadowing": "I would acknowledge the mistake, assess its impact and take steps to correct it. Afterward, I would look for a practical way to prevent the same issue. The goal is to learn, not to hide what happened.",
+      "followups": [
+        {
+          "question": "What if you cannot remember a real example?",
+          "answer": "I would ask for a moment to think rather than invent a story."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "reconnaître",
+          "answer": "acknowledge"
+        },
+        {
+          "prompt": "évaluer",
+          "answer": "assess"
+        },
+        {
+          "prompt": "prévenir",
+          "answer": "prevent"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: acknowledge, impact, prevention.",
+        "Answer this without notes: What if you cannot remember a real example?",
+        "Use acknowledge in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "I would acknowledge the mistake, assess its impact and take steps to correct it."
+    },
+    {
+      "id": "GEN26",
+      "legacy_day": 26,
+      "title": "Small talk",
+      "question": "How would you start a conversation at a conference?",
+      "answer": "Hi, is this your first time at this event? I am curious about the talks on automation. Have you attended any interesting sessions so far? It is useful to ask an open question and listen to the answer.",
+      "basis": "illustrative",
+      "key_points": [
+        "opening",
+        "shared topic",
+        "open question"
+      ],
+      "vocabulary": [
+        {
+          "english": "so far",
+          "french": "jusqu’ici"
+        },
+        {
+          "english": "attend",
+          "french": "assister à"
+        },
+        {
+          "english": "shared topic",
+          "french": "sujet commun"
+        }
+      ],
+      "shadowing": "Hi, is this your first time at this event? I am curious about the talks on automation. Have you attended any interesting sessions so far? It is useful to ask an open question and listen to the answer.",
+      "followups": [
+        {
+          "question": "How would you end politely?",
+          "answer": "It was nice talking to you. I hope you enjoy the rest of the event."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "jusqu’ici",
+          "answer": "so far"
+        },
+        {
+          "prompt": "assister à",
+          "answer": "attend"
+        },
+        {
+          "prompt": "sujet commun",
+          "answer": "shared topic"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: opening, shared topic, open question.",
+        "Answer this without notes: How would you end politely?",
+        "Use so far in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "Hi, is this your first time at this event? I am curious about the talks on automation."
+    },
+    {
+      "id": "GEN27",
+      "legacy_day": 27,
+      "title": "Nuance",
+      "question": "Is waking up early always better?",
+      "answer": "Not necessarily. Some people concentrate better in the morning, while others are more productive later. The important thing is finding a schedule that supports enough rest and fits your responsibilities.",
+      "basis": "illustrative",
+      "key_points": [
+        "not necessarily",
+        "individual differences",
+        "rest"
+      ],
+      "vocabulary": [
+        {
+          "english": "not necessarily",
+          "french": "pas nécessairement"
+        },
+        {
+          "english": "while",
+          "french": "tandis que"
+        },
+        {
+          "english": "fit",
+          "french": "être compatible avec"
+        }
+      ],
+      "shadowing": "Not necessarily. Some people concentrate better in the morning, while others are more productive later. The important thing is finding a schedule that supports enough rest and fits your responsibilities.",
+      "followups": [
+        {
+          "question": "What if work starts early?",
+          "answer": "Then I would adapt my schedule while protecting enough sleep."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "pas nécessairement",
+          "answer": "not necessarily"
+        },
+        {
+          "prompt": "tandis que",
+          "answer": "while"
+        },
+        {
+          "prompt": "être compatible avec",
+          "answer": "fit"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: not necessarily, individual differences, rest.",
+        "Answer this without notes: What if work starts early?",
+        "Use not necessarily in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "Not necessarily."
+    },
+    {
+      "id": "GEN28",
+      "legacy_day": 28,
+      "title": "Natural expressions",
+      "question": "Describe a fictional project that changed direction.",
+      "answer": "At first, the team was on the same page. Then a new requirement came up, and we had to rethink the plan. We took it one step at a time and eventually found a workable solution.",
+      "basis": "illustrative",
+      "key_points": [
+        "initial agreement",
+        "change",
+        "solution"
+      ],
+      "vocabulary": [
+        {
+          "english": "on the same page",
+          "french": "sur la même longueur d’onde"
+        },
+        {
+          "english": "come up",
+          "french": "survenir"
+        },
+        {
+          "english": "workable",
+          "french": "réalisable"
+        }
+      ],
+      "shadowing": "At first, the team was on the same page. Then a new requirement came up, and we had to rethink the plan. We took it one step at a time and eventually found a workable solution.",
+      "followups": [
+        {
+          "question": "What does on the same page mean?",
+          "answer": "It means people share an understanding or agree on the situation."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "sur la même longueur d’onde",
+          "answer": "on the same page"
+        },
+        {
+          "prompt": "survenir",
+          "answer": "come up"
+        },
+        {
+          "prompt": "réalisable",
+          "answer": "workable"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: initial agreement, change, solution.",
+        "Answer this without notes: What does on the same page mean?",
+        "Use on the same page in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "At first, the team was on the same page."
+    },
+    {
+      "id": "GEN29",
+      "legacy_day": 29,
+      "title": "Final speaking task",
+      "question": "Describe a change you would like to make in the next year.",
+      "answer": "One possible goal is to communicate more confidently in professional situations. I would practise short answers, review recordings and gradually handle more challenging conversations. The aim would be to express ideas clearly even when I have not prepared the exact question.",
+      "basis": "illustrative",
+      "key_points": [
+        "goal",
+        "practice",
+        "measure progress"
+      ],
+      "vocabulary": [
+        {
+          "english": "challenging",
+          "french": "exigeant"
+        },
+        {
+          "english": "handle",
+          "french": "gérer"
+        },
+        {
+          "english": "comfortably",
+          "french": "avec aisance"
+        }
+      ],
+      "shadowing": "One possible goal is to communicate more confidently in professional situations. I would practise short answers, review recordings and gradually handle more challenging conversations. The aim would be to express ideas clearly even when I have not prepared the exact question.",
+      "followups": [
+        {
+          "question": "How would you know it is working?",
+          "answer": "I would compare recordings and check whether I can handle unexpected questions more comfortably."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "exigeant",
+          "answer": "challenging"
+        },
+        {
+          "prompt": "gérer",
+          "answer": "handle"
+        },
+        {
+          "prompt": "avec aisance",
+          "answer": "comfortably"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: goal, practice, measure progress.",
+        "Answer this without notes: How would you know it is working?",
+        "Use challenging in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "One possible goal is to communicate more confidently in professional situations."
+    },
+    {
+      "id": "GEN30",
+      "legacy_day": 30,
+      "title": "Next cycle",
+      "question": "How would you plan your next learning cycle?",
+      "answer": "I would review my first and latest recordings, identify one recurring difficulty and choose exercises that target it. I would keep practising the skills that already work while gradually increasing the challenge.",
+      "basis": "illustrative",
+      "key_points": [
+        "compare",
+        "recurring difficulty",
+        "target"
+      ],
+      "vocabulary": [
+        {
+          "english": "recurring",
+          "french": "récurrent"
+        },
+        {
+          "english": "target",
+          "french": "cibler"
+        },
+        {
+          "english": "rely on",
+          "french": "se fier à"
+        }
+      ],
+      "shadowing": "I would review my first and latest recordings, identify one recurring difficulty and choose exercises that target it. I would keep practising the skills that already work while gradually increasing the challenge.",
+      "followups": [
+        {
+          "question": "What if progress feels slow?",
+          "answer": "I would look for specific improvements rather than relying only on how I feel."
+        }
+      ],
+      "recall": [
+        {
+          "prompt": "récurrent",
+          "answer": "recurring"
+        },
+        {
+          "prompt": "cibler",
+          "answer": "target"
+        },
+        {
+          "prompt": "se fier à",
+          "answer": "rely on"
+        }
+      ],
+      "practice": [
+        "Shadow the model in thought groups. Then close it and speak using: compare, recurring difficulty, target.",
+        "Answer this without notes: What if progress feels slow?",
+        "Use recurring in a new sentence about a real or fictional situation."
+      ],
+      "short_answer": "I would review my first and latest recordings, identify one recurring difficulty and choose exercises that target it."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Technical backlog before the final release (baseline: 2.0.0-alpha.4 validated; this file describes 2.0.0-rc.2)
+
+Rule for every item: keep ids, recordings, notes, favourites and progress; do not touch the 1.6.5 microphone code beyond what the item needs, and re-run the microphone tests (C13/C14/V15); pedagogical content is never modified without ChatGPT's validation; simulated tests are reported separately from real-iPhone tests.
+
+| # | Item | Status in rc.2 | Acceptance criteria and how they are met |
+|---|---|---|---|
+| P1 | Speaking feedback in the new sections (optional transcript, manual entry, imported assistant feedback, corrected version, comparison) | **Implemented, simulated tests only** | Card "Transcript and feedback (optional)" under every recording in My Career, Technical, Daily English and session follow-ups. Transcript is typed, pasted or dictated; automatic transcription is optional, off by default, never required; recording is saved on its own. No correction is ever produced by the app: corrections appear only after you paste your assistant's JSON answer (same parser as v1.6.x, extended with grammar / vocabulary category). Feedback is stored per attempt. Practise the natural version sentence by sentence, record a new attempt, compare attempts. |
+| B1 | Backup includes imported content batches and their versions | **Done (simulated)** | The backup carries every imported batch and the version of every loaded batch. Restore on a clean install brings batches, versions and progress back. Differences (missing/different batch, invalid batch, older backup without batches, saved items whose content is not loaded) are reported in Today › Content and data. Tested with a 2000-question batch. Backups made by alpha.1–4 still import; they keep the batches already on the device and say so. |
+| B2 | Evolving professional information configurable from personal fields | **Done (simulated)** | No professional fact is written in the V2 code. Defaults live in the content config (`personal_defaults`, replaceable by an imported config); a personal field overrides them, an emptied field stays empty, "Use the content default" restores them. Content that hard-codes a fact is detected and listed (Content and data, and `FIXED_FACTS_REPORT.md`): never edited here. |
+| B3 | Optional transcription, correction and AI-feedback import in the new sections | **Done together with P1** | See P1. Microphone code unchanged; automatic transcription is started after the microphone has started, with the same helpers as v1.6.x, and any failure only produces a message. |
+| B4 | **Done (simulated), PROGRAMME.md rule** | Single questions end at **Question Ready**. **Interview Ready**: two distinct mocks on different days (one technical or mixed), every applicable dimension ≥ 4 of 5, no unresolved factual error, ≥ 2 follow-ups answered aloud, 100% of the questions answered; latest result of each mock; readiness can be lost; criteria in config `interview_ready`, shown in Simulator. Mock kinds and the 100% rule confirmed by ChatGPT. |
+| B5 | Preservation of ids, recordings, notes, favourites, progress | Ongoing | Non-regression suite extended at each step (660 tests in rc.2). |
+| B6 | KNOWN_LIMITATIONS.md and backlog version number | Done | rc.2 |
+
+**Waiting for ChatGPT:** nothing; the HR01 / HR04 patch is integrated.
+
+**Release gates:** pedagogical validation by ChatGPT, acceptance on a real iPhone (`IPHONE_CHECKLIST.md`). Nothing is published as final before these three.

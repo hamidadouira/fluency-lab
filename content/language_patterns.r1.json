@@ -1,0 +1,698 @@
+[
+  {
+    "id": 1,
+    "pattern": "At [company], I was responsible for [area].",
+    "example": "At CATS, I was responsible for the automation of end-to-end tests.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 2,
+    "pattern": "I worked across [number] teams to [goal].",
+    "example": "I worked across three squads to adapt the automated suites.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 3,
+    "pattern": "My main focus was [topic].",
+    "example": "My main focus was integration and validation.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 4,
+    "pattern": "I took ownership of [area] after [event].",
+    "example": "I took ownership of QA after a restructuring.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 5,
+    "pattern": "I designed and developed [solution] on my own.",
+    "example": "I designed and developed a generation tool on my own.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 6,
+    "pattern": "I contributed to [project], in particular [part].",
+    "example": "I contributed to the migration, in particular the learning phase.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 7,
+    "pattern": "Before that, I worked on [topic] at [company].",
+    "example": "Before that, I worked on mobile automation at Rakuten DX.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 8,
+    "pattern": "What I enjoyed most was [aspect].",
+    "example": "What I enjoyed most was working with international teams.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 9,
+    "pattern": "The context was [situation].",
+    "example": "The context was a platform with several dependent applications.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 10,
+    "pattern": "To give you a concrete example, [fact].",
+    "example": "To give you a concrete example, I generated Test Plans through the APIs.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 11,
+    "pattern": "I chose [A] because [reason].",
+    "example": "I chose explicit waits because they are more stable.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 12,
+    "pattern": "The main criteria were [list].",
+    "example": "The main criteria were stability, team skills and CI fit.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 13,
+    "pattern": "I weighed [A] against [B].",
+    "example": "I weighed speed against maintainability.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 14,
+    "pattern": "The trade-off was between [A] and [B].",
+    "example": "The trade-off was between coverage and execution time.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 15,
+    "pattern": "Given [constraint], the best option was [choice].",
+    "example": "Given the schedule, the best option was to focus on critical flows.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 16,
+    "pattern": "I decided to [action] so that [result].",
+    "example": "I decided to split the suite so that feedback is faster.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 17,
+    "pattern": "Rather than [A], I preferred [B].",
+    "example": "Rather than rerun blindly, I preferred to analyse the logs.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 18,
+    "pattern": "That’s why I [action].",
+    "example": "That’s why I document the decision.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 19,
+    "pattern": "I made the call based on [evidence].",
+    "example": "I made the call based on the risk assessment.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 20,
+    "pattern": "In hindsight, I would [change].",
+    "example": "In hindsight, I would involve the developers earlier.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 21,
+    "pattern": "In my view, [opinion].",
+    "example": "In my view, quality is a shared responsibility.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 22,
+    "pattern": "The way I see it, [opinion].",
+    "example": "The way I see it, automation should support exploratory testing.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 23,
+    "pattern": "One strong argument for [A] is [reason].",
+    "example": "One strong argument for Playwright is auto-waiting.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 24,
+    "pattern": "I’d argue that [claim], because [reason].",
+    "example": "I’d argue that smoke tests must stay small, because speed matters.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 25,
+    "pattern": "The evidence points to [conclusion].",
+    "example": "The evidence points to a timing problem.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 26,
+    "pattern": "That said, [counterpoint].",
+    "example": "That said, a migration has a cost.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 27,
+    "pattern": "I understand your concern, and [response].",
+    "example": "I understand your concern, and I suggest a pilot.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 28,
+    "pattern": "I’d suggest [action] to reduce [risk].",
+    "example": "I’d suggest a pilot to reduce the risk.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 29,
+    "pattern": "What matters to me is [value].",
+    "example": "What matters to me is a clear decision.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 30,
+    "pattern": "I’m confident that [claim], as long as [condition].",
+    "example": "I’m confident that it works, as long as the data is stable.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 31,
+    "pattern": "[A] is [adj], whereas [B] is [adj].",
+    "example": "Selenium is mature, whereas Playwright is more modern.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 32,
+    "pattern": "Compared with [B], [A] offers [advantage].",
+    "example": "Compared with Selenium, Playwright offers auto-waiting.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 33,
+    "pattern": "On the one hand, [A]. On the other hand, [B].",
+    "example": "On the one hand, it is fast. On the other hand, it is less flexible.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 34,
+    "pattern": "The main difference is [point].",
+    "example": "The main difference is where the tests run.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 35,
+    "pattern": "[A] and [B] both [shared point], but [difference].",
+    "example": "Both tools automate browsers, but they differ in architecture.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 36,
+    "pattern": "It depends on [factors].",
+    "example": "It depends on the team’s skills and the application.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 37,
+    "pattern": "I’d lean toward [A] for [case].",
+    "example": "I’d lean toward Playwright for a new web project.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 38,
+    "pattern": "[A] makes more sense when [condition].",
+    "example": "Cucumber makes more sense when business people read scenarios.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 39,
+    "pattern": "It depends.",
+    "example": "It depends on the context.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 40,
+    "pattern": "In most cases, [statement].",
+    "example": "In most cases, reruns hide problems.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 41,
+    "pattern": "To some extent, [statement].",
+    "example": "To some extent, automation reduces manual effort.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 42,
+    "pattern": "As far as I know, [statement].",
+    "example": "As far as I know, Xray Cloud uses GraphQL.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 43,
+    "pattern": "Generally speaking, [statement].",
+    "example": "Generally speaking, UI tests are slower than API tests.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 44,
+    "pattern": "I’d say [statement], but I’d need to check.",
+    "example": "I’d say it takes two weeks, but I’d need to check.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 45,
+    "pattern": "It’s not always the case that [statement].",
+    "example": "It’s not always the case that more tests mean more quality.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 46,
+    "pattern": "To be fair, [statement].",
+    "example": "To be fair, the tool has improved.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 47,
+    "pattern": "That’s mostly true, but [exception].",
+    "example": "That’s mostly true, but there is one exception.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 48,
+    "pattern": "I wouldn’t go that far.",
+    "example": "I wouldn’t go that far; the data is limited.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 49,
+    "pattern": "Could you clarify what you mean by [term]?",
+    "example": "Could you clarify what you mean by “ownership”?",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 50,
+    "pattern": "Just to make sure I understand, you’re asking about [topic]?",
+    "example": "Just to make sure I understand, you’re asking about CI?",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 51,
+    "pattern": "Do you mean [A] or [B]?",
+    "example": "Do you mean functional or performance testing?",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 52,
+    "pattern": "Could you give me an example?",
+    "example": "Could you give me an example of the situation?",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 53,
+    "pattern": "Let me rephrase that: [summary].",
+    "example": "Let me rephrase that: you want to know my role.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 54,
+    "pattern": "Sorry, could you repeat the last part?",
+    "example": "Sorry, could you repeat the last part?",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 55,
+    "pattern": "Is that the kind of answer you’re looking for?",
+    "example": "Is that the kind of answer you’re looking for?",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 56,
+    "pattern": "Would you like more detail on [point]?",
+    "example": "Would you like more detail on the architecture?",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 57,
+    "pattern": "Let me make sure I covered your question.",
+    "example": "Let me make sure I covered your question.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 58,
+    "pattern": "I’m not sure I followed; could you say that differently?",
+    "example": "I’m not sure I followed; could you say that differently?",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 59,
+    "pattern": "It depends on [scope, duration, conditions].",
+    "example": "It depends on the scope and the duration.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 60,
+    "pattern": "I’m looking for [figure], depending on [condition].",
+    "example": "I’m looking for {{salary_range}}, depending on the package.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 61,
+    "pattern": "Could you share the budget range?",
+    "example": "Could you share the budget range for this role?",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 62,
+    "pattern": "I’m open to discussing [topic].",
+    "example": "I’m open to discussing the start date.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 63,
+    "pattern": "I’m open to finding a fair agreement.",
+    "example": "I’m open to finding a fair agreement.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 64,
+    "pattern": "Would it be possible to [request]?",
+    "example": "Would it be possible to start in January?",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 65,
+    "pattern": "What could change on your side: [options]?",
+    "example": "What could change on your side: the scope or the duration?",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 66,
+    "pattern": "I’d need [condition] to accept.",
+    "example": "I’d need a mainly remote setup to accept.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 67,
+    "pattern": "Let’s see what works for both sides.",
+    "example": "Let’s see what works for both sides.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 68,
+    "pattern": "Thank you for being transparent about [topic].",
+    "example": "Thank you for being transparent about the budget.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 69,
+    "pattern": "That’s a good question. Let me think for a second.",
+    "example": "That’s a good question. Let me think for a second.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 70,
+    "pattern": "Let me structure my answer: first, [A]; second, [B].",
+    "example": "Let me structure my answer: first, the context; second, the action.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 71,
+    "pattern": "I haven’t worked with [X] directly, but [related experience].",
+    "example": "I haven’t worked with Azure DevOps directly, but I know Xray and GitLab.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 72,
+    "pattern": "I’m not sure, but my understanding is [statement].",
+    "example": "I’m not sure, but my understanding is that it uses GraphQL.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 73,
+    "pattern": "I don’t have the exact figure, but [qualitative answer].",
+    "example": "I don’t have the exact figure, but the difference was clear.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 74,
+    "pattern": "I’d be happy to follow up with the details.",
+    "example": "I’d be happy to follow up with the details.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 75,
+    "pattern": "Let me give you a different example.",
+    "example": "Let me give you a different example.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 76,
+    "pattern": "If I were in that situation, I’d [action].",
+    "example": "If I were in that situation, I’d reproduce the issue first.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 77,
+    "pattern": "To be honest, [honest statement].",
+    "example": "To be honest, I’m still learning Playwright.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 78,
+    "pattern": "Could we come back to that point later?",
+    "example": "Could we come back to that point later?",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 79,
+    "pattern": "As a result, [outcome].",
+    "example": "As a result, the preparation is automated.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 80,
+    "pattern": "This made it easier to [benefit].",
+    "example": "This made it easier to analyse failures.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 81,
+    "pattern": "The team could [new capability].",
+    "example": "The team could rely on clearer reports.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 82,
+    "pattern": "This reduced the risk of [problem].",
+    "example": "This reduced the risk of duplicated work.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 83,
+    "pattern": "It helped us [achievement].",
+    "example": "It helped us detect problems earlier.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 84,
+    "pattern": "The main benefit was [benefit].",
+    "example": "The main benefit was visibility.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 85,
+    "pattern": "We saw [qualitative change].",
+    "example": "We saw fewer repeated discussions.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 86,
+    "pattern": "I can’t quote a number, but [qualitative evidence].",
+    "example": "I can’t quote a number, but the process was clearly smoother.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 87,
+    "pattern": "I’d like to answer in three parts.",
+    "example": "I’d like to answer in three parts.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 88,
+    "pattern": "First… Then… After that… Finally…",
+    "example": "First, I read the logs. Then I reproduce. Finally, I fix.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 89,
+    "pattern": "To start with, [topic].",
+    "example": "To start with, the context.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 90,
+    "pattern": "Moving on to [topic].",
+    "example": "Moving on to the pipeline.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 91,
+    "pattern": "In short, [summary].",
+    "example": "In short, I own quality and automation.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 92,
+    "pattern": "To sum up, [summary].",
+    "example": "To sum up, I combine both.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 93,
+    "pattern": "The key point is [point].",
+    "example": "The key point is stability.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 94,
+    "pattern": "Let me give you an example.",
+    "example": "Let me give you an example.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 95,
+    "pattern": "That covers [topic]. Would you like me to go deeper?",
+    "example": "That covers the design. Would you like me to go deeper?",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 96,
+    "pattern": "Coming back to your question, [answer].",
+    "example": "Coming back to your question, the answer is yes.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 97,
+    "pattern": "[Term] is a [category] that [function].",
+    "example": "A pipeline is a sequence of automated steps that builds and tests code.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 98,
+    "pattern": "Think of [term] as [analogy].",
+    "example": "Think of a smoke test as a quick health check.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 99,
+    "pattern": "In simple terms, [explanation].",
+    "example": "In simple terms, a token proves who you are.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 100,
+    "pattern": "It works like this: [steps].",
+    "example": "It works like this: the test sends a request, then checks the response.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 101,
+    "pattern": "The idea is to [purpose].",
+    "example": "The idea is to catch problems early.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 102,
+    "pattern": "The difference between [A] and [B] is [point].",
+    "example": "The difference between 401 and 403 is authentication versus permission.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 103,
+    "pattern": "This matters because [reason].",
+    "example": "This matters because slow feedback costs time.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 104,
+    "pattern": "A typical example is [case].",
+    "example": "A typical example is a login test.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 105,
+    "pattern": "For instance, [case].",
+    "example": "For instance, a fragile locator.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 106,
+    "pattern": "Put differently, [rephrase].",
+    "example": "Put differently, the test depends on timing.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 107,
+    "pattern": "The situation was [context].",
+    "example": "The situation was a release with a tight schedule.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 108,
+    "pattern": "My responsibility was [role].",
+    "example": "My responsibility was to give a recommendation.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 109,
+    "pattern": "What I did was [action].",
+    "example": "What I did was review the risks with the team.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 110,
+    "pattern": "The outcome was [result].",
+    "example": "The outcome was a clear decision.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 111,
+    "pattern": "What I learned was [lesson].",
+    "example": "What I learned was to involve people earlier.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 112,
+    "pattern": "Looking back, [reflection].",
+    "example": "Looking back, I would document earlier.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 113,
+    "pattern": "I took the initiative to [action].",
+    "example": "I took the initiative to propose a pilot.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 114,
+    "pattern": "I acknowledged [issue] and [action].",
+    "example": "I acknowledged the mistake and informed the team.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 115,
+    "pattern": "We disagreed on [topic], so [action].",
+    "example": "We disagreed on severity, so we checked the requirement.",
+    "basis": "illustrative; not personal fact"
+  },
+  {
+    "id": 116,
+    "pattern": "Under pressure, I [action].",
+    "example": "Under pressure, I prioritised the critical flows.",
+    "basis": "illustrative; not personal fact"
+  }
+]

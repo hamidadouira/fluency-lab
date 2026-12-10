@@ -1,0 +1,105 @@
+{
+  "version": "2.0-content-r5-facts-patch",
+  "questions": [
+    {
+      "id": "HR01",
+      "domain": "hr",
+      "question": "Why are you looking for a new opportunity?",
+      "answer": "My current external assignment is approaching its end under the three-year duration policy. I am looking for a senior QA opportunity combining automation and broader quality responsibilities.",
+      "short_answer": "My current external assignment is approaching its end under the three-year duration policy.",
+      "basis": "experience/preference",
+      "vocabulary": [
+        {
+          "english": "assignment",
+          "french": "mission"
+        },
+        {
+          "english": "opportunity",
+          "french": "opportunité"
+        }
+      ],
+      "shadowing": "My current external assignment is approaching its end under the three-year duration policy. I am looking for a senior QA opportunity combining automation and broader quality responsibilities.",
+      "followups": [
+        {
+          "question": "When are you available?",
+          "answer": "My target start date is {{available_from}}, subject to confirmation."
+        }
+      ],
+      "practice": [
+        "Listen and shadow the model.",
+        "Retell the answer using three key ideas without reading.",
+        "Answer the follow-up without notes."
+      ],
+      "recall": [
+        {
+          "prompt": "mission",
+          "answer": "assignment"
+        },
+        {
+          "prompt": "opportunité",
+          "answer": "opportunity"
+        }
+      ],
+      "key_points": [
+        "Assignment ending",
+        "next opportunity",
+        "senior QA contribution"
+      ]
+    },
+    {
+      "id": "HR04",
+      "domain": "hr",
+      "question": "When are you available?",
+      "answer": "My current assignment is approaching its contractual end. My target start date is {{available_from}}, subject to confirmation of my contractual commitments. I would be happy to discuss your onboarding requirements.",
+      "short_answer": "My current assignment is approaching its contractual end.",
+      "basis": "experience/preference",
+      "vocabulary": [
+        {
+          "english": "availability",
+          "french": "disponibilité"
+        },
+        {
+          "english": "onboarding",
+          "french": "intégration"
+        },
+        {
+          "english": "subject to confirmation",
+          "french": "sous réserve de confirmation"
+        }
+      ],
+      "shadowing": "My current assignment is approaching its contractual end. My target start date is {{available_from}}, subject to confirmation of my contractual commitments. I would be happy to discuss your onboarding requirements.",
+      "followups": [
+        {
+          "question": "Can you start earlier?",
+          "answer": "I would need to confirm my current contractual commitments before agreeing to an earlier date."
+        }
+      ],
+      "practice": [
+        "Shadow the model aloud.",
+        "Retell using key points only.",
+        "Answer the follow-up without notes."
+      ],
+      "recall": [
+        {
+          "prompt": "disponibilité",
+          "answer": "availability"
+        },
+        {
+          "prompt": "intégration",
+          "answer": "onboarding"
+        },
+        {
+          "prompt": "sous réserve de confirmation",
+          "answer": "subject to confirmation"
+        }
+      ],
+      "key_points": [
+        "Contractual end",
+        "Target start date",
+        "exact date to confirm",
+        "onboarding"
+      ]
+    }
+  ],
+  "challenges": []
+}
