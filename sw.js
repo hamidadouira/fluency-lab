@@ -1,6 +1,6 @@
 /* Fluency Lab service worker. Bump V on every release.
    Only old app-shell caches (flab-shell-*) are deleted. The audio cache (flab-audio-v1) and IndexedDB (user data) are never touched by updates. */
-const V='flab-shell-v1.6.1',AUDIO='flab-audio-v1';
+const V='flab-shell-v1.6.2',AUDIO='flab-audio-v1';
 const ASSETS=['index.html','manifest.json','audio/sources.json','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','icons/apple-touch-icon.png'];
 const F=['./',...ASSETS];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).catch(err=>{console.error('Fluency Lab SW install failed; previous version stays active.',err);throw err})));
